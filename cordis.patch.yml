@@ -1,0 +1,4 @@
+# TODO/FIXME 提取（dsh-todo-extract）bundle patch：作为 profile 的一层 patch，插入本插件的加载行。
+- insert:
+    - id: todo-extract
+      name: 'dsh-todo-extract'
